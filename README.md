@@ -33,3 +33,6 @@ Section method: Columbia CDP orthographic drawing module, Illustrarch section gu
 - Third-party CAD blocks (e.g. the escalator side elevation used by `sections_r11.py`) are not redistributed: download them yourself from the source named in SKILL.md and respect their licences.
 - The older `build_r*.py` / `sections*.py` scripts come from a real mall project: their paths are placeholders (`<WORK_DIR>`, `<PROJECT_DIR>`) — edit the constants at the top before running.
 - Planning numbers are design defaults; always check the current codes (NBC/NBCS, local bye-laws, COA notifications) for real projects.
+
+## License
+MIT — see [LICENSE](LICENSE). You may use, modify and share this skill freely, keeping the copyright notice. The book entries are original summaries; the books themselves remain under their authors' and publishers' copyright. Building codes and standards cited (NBC, IS codes, COA rules) belong to their issuing bodies — always check the official current text.
